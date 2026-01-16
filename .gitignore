@@ -20,9 +20,9 @@ Desktop.ini
 *.sublime-project
 *.sublime-workspace
 
-# Cursor 相关（保留 commands 目录）
-.cursor/*
-!.cursor/commands/
+# Cursor 和共享目录（完全排除）
+.cursor/
+.shared/
 
 # Node.js
 node_modules/
